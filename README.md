@@ -4,7 +4,7 @@ Research dataset and implementation accompanying the study:
 
 **An Integrated Inspection System Combining Multi-Facet Mirror Imaging and Efficient Illumination-Aware Feature Fusion for Drill-Bit Surface Defect Detection**
 
-Sy Hieu Dau, Thi Phuc Dang, An Khang Le Nguyen, Xuan Dien Tran, and Trong Nhon Vo
+Sy Hieu Dau, Hoang Tuyen Nguyen Dang, An Khang Le Nguyen, Thi Phuc Dang
 
 ## 1. Overview
 
@@ -156,21 +156,6 @@ EIF-Det achieves 25.07 million parameters and a GPU inference latency of 10.03 m
 This dataset is designed for research on reflective cylindrical surfaces, complementary illumination, defect detection, feature fusion, and efficient industrial vision. The current data were collected from twist drill bits under controlled imaging conditions. Generalization to other cylindrical geometries, defect distributions, cameras, and production-line environments requires further evaluation.
 
 Dataset-specific performance should be interpreted together with the optical acquisition configuration and evaluation protocol.
-
-## 6. Citation
-
-If you use the dataset, implementation or methodology in academic work, please cite the accompanying manuscript. The citation below is a provisional entry until the final publication details are available.
-
-```bibtex
-@unpublished{dau_eif_det,
-  author = {Dau, Sy Hieu and Dang, Thi Phuc and Nguyen, An Khang Le
-            and Tran, Xuan Dien and Vo, Trong Nhon},
-  title  = {An Integrated Inspection System Combining Multi-Facet Mirror Imaging
-            and Efficient Illumination-Aware Feature Fusion for Drill-Bit Surface
-            Defect Detection},
-  note   = {Research manuscript}
-}
-```
 
 ## 7. Contact and licensing
 
